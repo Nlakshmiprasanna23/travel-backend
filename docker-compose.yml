@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  backend:
+    image: yourdockerhubusername/travel-backend:latest
+    container_name: travel-backend
+    ports:
+      - "8081:8081"
+    restart: always
